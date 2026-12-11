@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10251d, #234b36);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #174d32;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.upload-box {
+    border: 2px dashed #24965b;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#preview {
+    display: none;
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #168447;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#status {
+    margin: 20px 0;
+    color: #555;
+}
+
+#result {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: #f0f8f2;
+    border-radius: 12px;
+    text-align: left;
+}
+
+#result h2 {
+    color: #174d32;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#result p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+#freshness {
+    font-weight: bold;
+}
+
+/* FoodGuard AI Dashboard */
+
+#historyPanel {
+    margin: 35px auto;
+    padding: 25px;
+    max-width: 850px;
+    background: white;
+    color: #183b2b;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+#historyPanel h2 {
+    margin-bottom: 18px;
+    color: #087c45;
+}
+
+.history-card {
+    background: #f0f8f2;
+    border-left: 5px solid #13a45d;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.history-card h3 {
+    margin-top: 0;
+}
+
+#clearHistoryBtn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    #historyPanel {
+        margin: 15px;
+        padding: 15px;
+    }
+}
+
+/* Smart Food Alerts */
+
+.smart-alert {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 5px solid;
+}
+
+.smart-alert h3 {
+    margin-top: 0;
+}
+
+.smart-alert p {
+    margin-bottom: 0;
+}
+
+.smart-alert.danger {
+    background: #ffe5e5;
+    border-color: #dc2626;
+    color: #991b1b;
+}
+
+.smart-alert.warning {
+    background: #fff4d6;
+    border-color: #e5a000;
+    color: #805500;
+}
+
+.smart-alert.success {
+    background: #e2f7e9;
+    border-color: #16a34a;
+    color: #166534;
+}
+
+.smart-alert.info {
+    background: #e5f1ff;
+    border-color: #2563eb;
+    color: #1e40af;
+}
+

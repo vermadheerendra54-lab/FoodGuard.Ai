@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodGuard AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍎 FoodGuard AI</h1>
+        <p>Smart Food Freshness Assistant</p>
+    </header>
+
+    <div class="container">
+
+        <h2>AI Food Expiry Predictor</h2>
+
+        <p>Upload your food image to analyze it.</p>
+
+        <input type="file" id="imageInput" accept="image/*">
+
+        <br><br>
+
+        <img id="preview" width="200" style="display:none;">
+
+        <br><br>
+
+        <label>Food Purchase Date:</label>
+
+        <input type="date" id="purchaseDate">
+
+        <br><br>
+
+        <label>Storage Condition:</label>
+
+        <select id="storage">
+            <option value="room">Room Temperature</option>
+            <option value="fridge">Refrigerator</option>
+            <option value="freezer">Freezer</option>
+        </select>
+
+        <br><br>
+
+        <button id="predictBtn" type="button">
+            Analyze Food
+        </button>
+
+        <p id="status">Loading AI Model...</p>
+
+        <div id="result" style="display:none;">
+
+            <h3>AI Analysis Result</h3>
+
+            <p id="fruitName"></p>
+            <p id="freshness"></p>
+            <p id="confidence"></p>
+            <p id="recommendation"></p>
+
+        </div>
+
+    </div>
+
+    <!-- TensorFlow -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+
+    <!-- Teachable Machine -->
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
